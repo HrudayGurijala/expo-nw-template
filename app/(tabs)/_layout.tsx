@@ -15,6 +15,7 @@ const TabsLayout = () => {
           paddingTop: 8,
         },
         headerShown: false,
+        animation: "shift",
       }}
     >
       <Tabs.Screen
