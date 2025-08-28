@@ -6,8 +6,8 @@ const TabsLayout = () => {
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: "#1DA1F2",
-        tabBarInactiveTintColor: "#657786",
+        tabBarActiveTintColor: '#000',
+        tabBarInactiveTintColor: "gray",
         tabBarStyle: {
           backgroundColor: "#fff",
           borderTopWidth: 1,
